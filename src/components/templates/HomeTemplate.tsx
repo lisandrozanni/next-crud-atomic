@@ -64,7 +64,7 @@ export function HomeTemplate() {
     <main className="min-h-screen bg-slate-50 p-4 md:p-8">
       <div className="max-w-5xl mx-auto flex flex-col gap-6">
         <h1 className="text-3xl font-bold text-slate-900">
-          Posts
+          Posts App
         </h1>
 
         <PostForm onSubmit={handleSubmit} loading={loading} />
